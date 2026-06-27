@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"match3"},{"l":"match3.galat.engine"},{"l":"match3.galat.engine.events"},{"l":"match3.galat.engine.exceptions"},{"l":"match3.galat.engine.memento"},{"l":"match3.galat.utils"},{"l":"match3.gdx"}];updateSearchResults();
